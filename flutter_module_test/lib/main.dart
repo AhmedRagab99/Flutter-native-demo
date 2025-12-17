@@ -102,6 +102,7 @@ class _MyHomePageState extends State<MyHomePage> {
   @override
   void initState() {
     super.initState();
+    _getNativeData();
     _setupNativeListener();
   }
 
