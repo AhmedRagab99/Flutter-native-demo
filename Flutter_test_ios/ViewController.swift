@@ -52,7 +52,6 @@ class ViewController: UIViewController {
         self.flutterEngine = engine
         let channel = FlutterMethodChannel(name: "com.example.flutter_module_templates/native", binaryMessenger: engine.binaryMessenger)
         self.methodChannel = channel
-        channel.invokeMethod("receiveObject", arguments: ["name": self.sharedName, "value": self.sharedValue])
         // Listen for data from Flutter
         channel.setMethodCallHandler { [weak self] call, result in
             guard let self = self else { return }
@@ -73,7 +72,6 @@ class ViewController: UIViewController {
             } else if call.method == "receiveObject" {
                 // Return current shared data
                 result(["name": self.sharedName, "value": self.sharedValue])
-                
                 return
             }
             result(FlutterMethodNotImplemented)

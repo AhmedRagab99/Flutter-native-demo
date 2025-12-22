@@ -14,13 +14,13 @@ target 'Flutter_test_ios' do
   target 'Flutter_test_iosTests' do
     inherit! :search_paths
     # Pods for testing
-      install_all_flutter_pods(flutter_application_path)
+#      install_all_flutter_pods(flutter_application_path)
 
   end
 
   target 'Flutter_test_iosUITests' do
     # Pods for testing
-      install_all_flutter_pods(flutter_application_path)
+#      install_all_flutter_pods(flutter_application_path)
 
   end
   post_install do |installer|

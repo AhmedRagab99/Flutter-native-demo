@@ -1,0 +1,6 @@
+framework module SahlSDKLibIOS {
+  umbrella header "SahlSDKLibIOS.h"
+  export *
+
+  module * { export * }
+}

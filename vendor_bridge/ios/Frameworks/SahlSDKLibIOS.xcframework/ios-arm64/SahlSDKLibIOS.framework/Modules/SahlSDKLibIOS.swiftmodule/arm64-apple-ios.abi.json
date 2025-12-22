@@ -1,0 +1,3603 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Flutter",
+        "printedName": "Flutter",
+        "declKind": "Import",
+        "moduleName": "SahlSDKLibIOS"
+      },
+      {
+        "kind": "Import",
+        "name": "FlutterPluginRegistrant",
+        "printedName": "FlutterPluginRegistrant",
+        "declKind": "Import",
+        "moduleName": "SahlSDKLibIOS"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SahlFrameworkManager",
+        "printedName": "SahlFrameworkManager",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(isStagingMode:readCallBack:writeCallBack:getVersionCallBack:getErrorListCallBack:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SahlFrameworkManager",
+                "printedName": "SahlSDKLibIOS.SahlFrameworkManager",
+                "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ReadOperationResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReadOperationResult",
+                    "printedName": "SahlSDKLibIOS.ReadOperationResult",
+                    "usr": "s:13SahlSDKLibIOS19ReadOperationResultC"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ChargeOperationResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ChargeOperationResult",
+                    "printedName": "SahlSDKLibIOS.ChargeOperationResult",
+                    "usr": "s:13SahlSDKLibIOS21ChargeOperationResultC"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([SahlSDKLibIOS.OperationError]) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.OperationError]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OperationError",
+                        "printedName": "SahlSDKLibIOS.OperationError",
+                        "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC13isStagingMode12readCallBack05writejK0010getVersionjK00m9ErrorListjK0ACSb_yAA19ReadOperationResultCcyAA06ChargerS0CcySScySayAA0rO0CGctcfc",
+            "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC13isStagingMode12readCallBack05writejK0010getVersionjK00m9ErrorListjK0ACSb_yAA19ReadOperationResultCcyAA06ChargerS0CcySScySayAA0rO0CGctcfc",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "ReadCard",
+            "printedName": "ReadCard(readPayLoad:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC8ReadCard11readPayLoadySDySSypG_tF",
+            "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC8ReadCard11readPayLoadySDySSypG_tF",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "WriteCharge",
+            "printedName": "WriteCharge(chargePayload:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC11WriteCharge13chargePayloadySDySSypG_tF",
+            "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC11WriteCharge13chargePayloadySDySSypG_tF",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "GetVersion",
+            "printedName": "GetVersion()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC10GetVersionyyF",
+            "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC10GetVersionyyF",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getErrorList",
+            "printedName": "getErrorList()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC12getErrorListyyF",
+            "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC12getErrorListyyF",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS0A16FrameworkManagerC",
+        "mangledName": "$s13SahlSDKLibIOS0A16FrameworkManagerC",
+        "moduleName": "SahlSDKLibIOS",
+        "intro_iOS": "13.0",
+        "declAttributes": [
+          "AccessControl",
+          "Available"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OperationError",
+        "printedName": "OperationError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "Category",
+            "printedName": "Category",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ErrorCategory",
+                "printedName": "SahlSDKLibIOS.ErrorCategory",
+                "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovp",
+            "mangledName": "$s13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovg",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovs",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0Ovs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0OvM",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC8CategoryAA0eF0OvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ErrorCode",
+            "printedName": "ErrorCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS14OperationErrorC0E4CodeSivp",
+            "mangledName": "$s13SahlSDKLibIOS14OperationErrorC0E4CodeSivp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC0E4CodeSivg",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC0E4CodeSivg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC0E4CodeSivs",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC0E4CodeSivs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC0E4CodeSivM",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC0E4CodeSivM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "Description",
+            "printedName": "Description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS14OperationErrorC11DescriptionSSvp",
+            "mangledName": "$s13SahlSDKLibIOS14OperationErrorC11DescriptionSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC11DescriptionSSvg",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC11DescriptionSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC11DescriptionSSvs",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC11DescriptionSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC11DescriptionSSvM",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC11DescriptionSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "EnglishDisplayMessage",
+            "printedName": "EnglishDisplayMessage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvp",
+            "mangledName": "$s13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvg",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvs",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvM",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC21EnglishDisplayMessageSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ArabicDisplayMessage",
+            "printedName": "ArabicDisplayMessage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvp",
+            "mangledName": "$s13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvg",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvs",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvM",
+                "mangledName": "$s13SahlSDKLibIOS14OperationErrorC20ArabicDisplayMessageSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS14OperationErrorC",
+        "mangledName": "$s13SahlSDKLibIOS14OperationErrorC",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ChargeOperationResult",
+        "printedName": "ChargeOperationResult",
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS21ChargeOperationResultC",
+        "mangledName": "$s13SahlSDKLibIOS21ChargeOperationResultC",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "superclassUsr": "s:13SahlSDKLibIOS15OperationResultC",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "SahlSDKLibIOS.OperationResult"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SahlSDKLibIOS"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MeterManufacturer",
+        "printedName": "MeterManufacturer",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "Unknown",
+            "printedName": "Unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO7UnknownyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO7UnknownyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "GT",
+            "printedName": "GT",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO2GTyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO2GTyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "ISKRA",
+            "printedName": "ISKRA",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO5ISKRAyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO5ISKRAyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "ELECTROMETER",
+            "printedName": "ELECTROMETER",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO12ELECTROMETERyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO12ELECTROMETERyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "ESMC",
+            "printedName": "ESMC",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO4ESMCyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO4ESMCyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "ELMAASARA",
+            "printedName": "ELMAASARA",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.MeterManufacturer.Type) -> SahlSDKLibIOS.MeterManufacturer",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO9ELMAASARAyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO9ELMAASARAyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Function",
+            "name": "getById",
+            "printedName": "getById(id:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MeterManufacturer",
+                "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO7getById2idACSiSg_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO7getById2idACSiSg_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SahlSDKLibIOS.MeterManufacturer?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO8rawValueACSgSi_tcfc",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO8rawValueACSgSi_tcfc",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO8rawValueSivp",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO8rawValueSivp",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS17MeterManufacturerO8rawValueSivg",
+                "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO8rawValueSivg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SahlSDKLibIOS.MeterManufacturer]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS17MeterManufacturerO8allCasesSayACGvpZ",
+            "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO8allCasesSayACGvpZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.MeterManufacturer]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS17MeterManufacturerO8allCasesSayACGvgZ",
+                "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO8allCasesSayACGvgZ",
+                "moduleName": "SahlSDKLibIOS",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO",
+        "mangledName": "$s13SahlSDKLibIOS17MeterManufacturerO",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.MeterManufacturer]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MeterManufacturer",
+                        "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                        "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Deserializer",
+        "printedName": "Deserializer",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "deserializeReadResult",
+            "printedName": "deserializeReadResult(readResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReadOperationResult",
+                "printedName": "SahlSDKLibIOS.ReadOperationResult",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS12DeserializerC21deserializeReadResult04readG0AA0f9OperationG0CSDySSypG_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS12DeserializerC21deserializeReadResult04readG0AA0f9OperationG0CSDySSypG_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deserializeChargeResult",
+            "printedName": "deserializeChargeResult(chargeResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ChargeOperationResult",
+                "printedName": "SahlSDKLibIOS.ChargeOperationResult",
+                "usr": "s:13SahlSDKLibIOS21ChargeOperationResultC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS12DeserializerC23deserializeChargeResult06chargeG0AA0f9OperationG0CSDySSypG_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS12DeserializerC23deserializeChargeResult06chargeG0AA0f9OperationG0CSDySSypG_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deserializeErrorResult",
+            "printedName": "deserializeErrorResult(errorResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OperationError",
+                "printedName": "SahlSDKLibIOS.OperationError",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS12DeserializerC22deserializeErrorResult05errorG0AA09OperationF0CSDySSypGSg_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS12DeserializerC22deserializeErrorResult05errorG0AA09OperationF0CSDySSypGSg_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deserializeErrorList",
+            "printedName": "deserializeErrorList(errorResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SahlSDKLibIOS.OperationError]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OperationError",
+                    "printedName": "SahlSDKLibIOS.OperationError",
+                    "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS12DeserializerC20deserializeErrorList11errorResultSayAA09OperationF0CGSSSg_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS12DeserializerC20deserializeErrorList11errorResultSayAA09OperationF0CGSSSg_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS12DeserializerC",
+        "mangledName": "$s13SahlSDKLibIOS12DeserializerC",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ReadOperationResult",
+        "printedName": "ReadOperationResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "CardId",
+            "printedName": "CardId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvp",
+            "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvg",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvs",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvM",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC6CardIdSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ElectricityCompany",
+            "printedName": "ElectricityCompany",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ElectricityCompany",
+                "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvp",
+            "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvg",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvs",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvM",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC18ElectricityCompanyAaDOvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "MeterManufacturer",
+            "printedName": "MeterManufacturer",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MeterManufacturer",
+                "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvp",
+            "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvg",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MeterManufacturer",
+                    "printedName": "SahlSDKLibIOS.MeterManufacturer",
+                    "usr": "s:13SahlSDKLibIOS17MeterManufacturerO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvs",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvM",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC17MeterManufacturerAaDOvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "Payload",
+            "printedName": "Payload",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvp",
+            "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvg",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvs",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvM",
+                "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC7PayloadSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS19ReadOperationResultC",
+        "mangledName": "$s13SahlSDKLibIOS19ReadOperationResultC",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "superclassUsr": "s:13SahlSDKLibIOS15OperationResultC",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "SahlSDKLibIOS.OperationResult"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SahlSDKLibIOS"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ErrorCategory",
+        "printedName": "ErrorCategory",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "UnhandledException",
+            "printedName": "UnhandledException",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO18UnhandledExceptionyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO18UnhandledExceptionyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "GeneralError",
+            "printedName": "GeneralError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO07GeneralD0yA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO07GeneralD0yA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "NotSupported",
+            "printedName": "NotSupported",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO12NotSupportedyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO12NotSupportedyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "TransmissionError",
+            "printedName": "TransmissionError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO012TransmissionD0yA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO012TransmissionD0yA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "TransformationError",
+            "printedName": "TransformationError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO014TransformationD0yA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO014TransformationD0yA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "ManufacturerError",
+            "printedName": "ManufacturerError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ErrorCategory.Type) -> SahlSDKLibIOS.ErrorCategory",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO012ManufacturerD0yA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO012ManufacturerD0yA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Function",
+            "name": "getById",
+            "printedName": "getById(id:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ErrorCategory",
+                "printedName": "SahlSDKLibIOS.ErrorCategory",
+                "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO7getById2idACSiSg_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO7getById2idACSiSg_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SahlSDKLibIOS.ErrorCategory?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO8rawValueACSgSi_tcfc",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO8rawValueACSgSi_tcfc",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO8rawValueSivp",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO8rawValueSivp",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS13ErrorCategoryO8rawValueSivg",
+                "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO8rawValueSivg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SahlSDKLibIOS.ErrorCategory]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorCategory",
+                    "printedName": "SahlSDKLibIOS.ErrorCategory",
+                    "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS13ErrorCategoryO8allCasesSayACGvpZ",
+            "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO8allCasesSayACGvpZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.ErrorCategory]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS13ErrorCategoryO8allCasesSayACGvgZ",
+                "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO8allCasesSayACGvgZ",
+                "moduleName": "SahlSDKLibIOS",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO",
+        "mangledName": "$s13SahlSDKLibIOS13ErrorCategoryO",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.ErrorCategory]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorCategory",
+                        "printedName": "SahlSDKLibIOS.ErrorCategory",
+                        "usr": "s:13SahlSDKLibIOS13ErrorCategoryO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SahlSDKLibIOS"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OperationResult",
+        "printedName": "OperationResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "IsSuccess",
+            "printedName": "IsSuccess",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS15OperationResultC9IsSuccessSbvp",
+            "mangledName": "$s13SahlSDKLibIOS15OperationResultC9IsSuccessSbvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC9IsSuccessSbvg",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC9IsSuccessSbvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC9IsSuccessSbvs",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC9IsSuccessSbvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC9IsSuccessSbvM",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC9IsSuccessSbvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "Error",
+            "printedName": "Error",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OperationError",
+                "printedName": "SahlSDKLibIOS.OperationError",
+                "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvp",
+            "mangledName": "$s13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OperationError",
+                    "printedName": "SahlSDKLibIOS.OperationError",
+                    "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvg",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OperationError",
+                    "printedName": "SahlSDKLibIOS.OperationError",
+                    "usr": "s:13SahlSDKLibIOS14OperationErrorC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvs",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0Cvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0CvM",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC5ErrorAA0dF0CvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "LogPayload",
+            "printedName": "LogPayload",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS15OperationResultC10LogPayloadSSvp",
+            "mangledName": "$s13SahlSDKLibIOS15OperationResultC10LogPayloadSSvp",
+            "moduleName": "SahlSDKLibIOS",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC10LogPayloadSSvg",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC10LogPayloadSSvg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC10LogPayloadSSvs",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC10LogPayloadSSvs",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS15OperationResultC10LogPayloadSSvM",
+                "mangledName": "$s13SahlSDKLibIOS15OperationResultC10LogPayloadSSvM",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:13SahlSDKLibIOS15OperationResultC",
+        "mangledName": "$s13SahlSDKLibIOS15OperationResultC",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ElectricityCompany",
+        "printedName": "ElectricityCompany",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "Unknown",
+            "printedName": "Unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO7UnknownyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO7UnknownyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "NorthCairo",
+            "printedName": "NorthCairo",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10NorthCairoyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10NorthCairoyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "SouthCairo",
+            "printedName": "SouthCairo",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10SouthCairoyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10SouthCairoyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "Canal",
+            "printedName": "Canal",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO5CanalyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO5CanalyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "Alexandria",
+            "printedName": "Alexandria",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10AlexandriayA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10AlexandriayA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "MiddleEgypt",
+            "printedName": "MiddleEgypt",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO11MiddleEgyptyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO11MiddleEgyptyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "UpperEgypt",
+            "printedName": "UpperEgypt",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10UpperEgyptyA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10UpperEgyptyA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "Behira",
+            "printedName": "Behira",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO6BehirayA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO6BehirayA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "NorthDelta",
+            "printedName": "NorthDelta",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10NorthDeltayA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10NorthDeltayA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Var",
+            "name": "SouthDelta",
+            "printedName": "SouthDelta",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SahlSDKLibIOS.ElectricityCompany.Type) -> SahlSDKLibIOS.ElectricityCompany",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO10SouthDeltayA2CmF",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO10SouthDeltayA2CmF",
+            "moduleName": "SahlSDKLibIOS"
+          },
+          {
+            "kind": "Function",
+            "name": "getById",
+            "printedName": "getById(id:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ElectricityCompany",
+                "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO7getById2idACSiSg_tFZ",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO7getById2idACSiSg_tFZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SahlSDKLibIOS.ElectricityCompany?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO8rawValueACSgSi_tcfc",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO8rawValueACSgSi_tcfc",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO8rawValueSivp",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO8rawValueSivp",
+            "moduleName": "SahlSDKLibIOS",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO8rawValueSivg",
+                "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO8rawValueSivg",
+                "moduleName": "SahlSDKLibIOS",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "allCases",
+            "printedName": "allCases",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[SahlSDKLibIOS.ElectricityCompany]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ElectricityCompany",
+                    "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                    "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO8allCasesSayACGvpZ",
+            "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO8allCasesSayACGvpZ",
+            "moduleName": "SahlSDKLibIOS",
+            "static": true,
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.ElectricityCompany]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO8allCasesSayACGvgZ",
+                "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO8allCasesSayACGvgZ",
+                "moduleName": "SahlSDKLibIOS",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO",
+        "mangledName": "$s13SahlSDKLibIOS18ElectricityCompanyO",
+        "moduleName": "SahlSDKLibIOS",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CaseIterable",
+            "printedName": "CaseIterable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "AllCases",
+                "printedName": "AllCases",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[SahlSDKLibIOS.ElectricityCompany]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ElectricityCompany",
+                        "printedName": "SahlSDKLibIOS.ElectricityCompany",
+                        "usr": "s:13SahlSDKLibIOS18ElectricityCompanyO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s12CaseIterableP",
+            "mangledName": "$ss12CaseIterableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Client\/SahlFrameworkManager.swift",
+      "kind": "StringLiteral",
+      "offset": 216,
+      "length": 19,
+      "value": "\"my flutter engine\""
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 104,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 123,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 149,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 167,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 190,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 104,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 123,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 149,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 167,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 190,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 104,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 123,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 149,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 167,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/MeterManufacturer.swift",
+      "kind": "IntegerLiteral",
+      "offset": 190,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ReadOperationResult.swift",
+      "kind": "StringLiteral",
+      "offset": 13,
+      "length": 19,
+      "value": "\"SahlSDKLibIOS.ReadOperationResult\""
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 95,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 121,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 147,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 178,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 211,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 242,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 95,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 121,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 147,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 178,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 211,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 242,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 95,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 121,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 147,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 178,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 211,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Error\/ErrorCategory.swift",
+      "kind": "IntegerLiteral",
+      "offset": 242,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 70,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 94,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 118,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 137,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 161,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 186,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 210,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 230,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 254,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 278,
+      "length": 1,
+      "value": "9"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 70,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 94,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 118,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 137,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 161,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 186,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 210,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 230,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 254,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 278,
+      "length": 1,
+      "value": "9"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 70,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 94,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 118,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 137,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 161,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 186,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 210,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 230,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 254,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/mayabouelkhir\/RiderProjects\/ohm\/OhmWrappers\/Flutter\/ISahl\/SahlSDKLibIOS\/SahlSDKLibIOS\/Model\/ElectricityCompany.swift",
+      "kind": "IntegerLiteral",
+      "offset": 278,
+      "length": 1,
+      "value": "9"
+    }
+  ]
+}

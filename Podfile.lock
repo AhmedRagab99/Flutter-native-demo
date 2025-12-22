@@ -2,21 +2,28 @@ PODS:
   - Flutter (1.0.0)
   - FlutterPluginRegistrant (0.0.1):
     - Flutter
+    - vendor_bridge
+  - vendor_bridge (0.0.1):
+    - Flutter
 
 DEPENDENCIES:
   - Flutter (from `flutter_module_test/.ios/Flutter`)
   - FlutterPluginRegistrant (from `flutter_module_test/.ios/Flutter/FlutterPluginRegistrant`)
+  - vendor_bridge (from `flutter_module_test/.ios/.symlinks/plugins/vendor_bridge/ios`)
 
 EXTERNAL SOURCES:
   Flutter:
     :path: flutter_module_test/.ios/Flutter
   FlutterPluginRegistrant:
     :path: flutter_module_test/.ios/Flutter/FlutterPluginRegistrant
+  vendor_bridge:
+    :path: flutter_module_test/.ios/.symlinks/plugins/vendor_bridge/ios
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  FlutterPluginRegistrant: 1bf2b93dcc6a731089dfe77f7a867be153c5008f
+  FlutterPluginRegistrant: f7d687077728167aef2ce32008220b24f007a5d6
+  vendor_bridge: ac70e0c0595d920567c8dbfbca765f9da2905fa1
 
-PODFILE CHECKSUM: cf8e9522787f347018565a7a76dc3c32ed1c053e
+PODFILE CHECKSUM: 098bbb7311d7af15dee3211cd3ff2b1c6eadc9a4
 
 COCOAPODS: 1.16.2

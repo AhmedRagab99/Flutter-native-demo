@@ -1,0 +1,99 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-module-flags: -target arm64-apple-ios17.5 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name SahlSDKLibIOS
+import Flutter
+import FlutterPluginRegistrant
+import Foundation
+@_exported import SahlSDKLibIOS
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@available(iOS 13.0, *)
+public class SahlFrameworkManager {
+  public init(isStagingMode: Swift.Bool, readCallBack: @escaping ((SahlSDKLibIOS.ReadOperationResult) -> Swift.Void), writeCallBack: @escaping ((SahlSDKLibIOS.ChargeOperationResult) -> Swift.Void), getVersionCallBack: @escaping ((Swift.String) -> Swift.Void), getErrorListCallBack: @escaping ((Swift.Array<SahlSDKLibIOS.OperationError>) -> Swift.Void))
+  public func ReadCard(readPayLoad: [Swift.String : Any])
+  public func WriteCharge(chargePayload: [Swift.String : Any])
+  public func GetVersion()
+  public func getErrorList()
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class OperationError {
+  public var Category: SahlSDKLibIOS.ErrorCategory
+  public var ErrorCode: Swift.Int
+  public var Description: Swift.String
+  public var EnglishDisplayMessage: Swift.String
+  public var ArabicDisplayMessage: Swift.String
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class ChargeOperationResult : SahlSDKLibIOS.OperationResult {
+  @objc deinit
+}
+public enum MeterManufacturer : Swift.Int, Swift.CaseIterable {
+  case Unknown, GT, ISKRA, ELECTROMETER, ESMC, ELMAASARA
+  public static func getById(id: Swift.Int!) -> SahlSDKLibIOS.MeterManufacturer
+  public init?(rawValue: Swift.Int)
+  public typealias AllCases = [SahlSDKLibIOS.MeterManufacturer]
+  public typealias RawValue = Swift.Int
+  public static var allCases: [SahlSDKLibIOS.MeterManufacturer] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class Deserializer {
+  public static func deserializeReadResult(readResult: Swift.Dictionary<Swift.String, Any>) -> SahlSDKLibIOS.ReadOperationResult
+  public static func deserializeChargeResult(chargeResult: Swift.Dictionary<Swift.String, Any>) -> SahlSDKLibIOS.ChargeOperationResult
+  public static func deserializeErrorResult(errorResult: Swift.Dictionary<Swift.String, Any>?) -> SahlSDKLibIOS.OperationError
+  public static func deserializeErrorList(errorResult: Swift.String?) -> Swift.Array<SahlSDKLibIOS.OperationError>
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class ReadOperationResult : SahlSDKLibIOS.OperationResult {
+  public var CardId: Swift.String
+  public var ElectricityCompany: SahlSDKLibIOS.ElectricityCompany
+  public var MeterManufacturer: SahlSDKLibIOS.MeterManufacturer
+  public var Payload: Swift.String
+  @objc deinit
+}
+public enum ErrorCategory : Swift.Int, Swift.CaseIterable {
+  case UnhandledException, GeneralError, NotSupported, TransmissionError, TransformationError, ManufacturerError
+  public static func getById(id: Swift.Int!) -> SahlSDKLibIOS.ErrorCategory
+  public init?(rawValue: Swift.Int)
+  public typealias AllCases = [SahlSDKLibIOS.ErrorCategory]
+  public typealias RawValue = Swift.Int
+  public static var allCases: [SahlSDKLibIOS.ErrorCategory] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers public class OperationResult {
+  public var IsSuccess: Swift.Bool
+  public var Error: SahlSDKLibIOS.OperationError
+  public var LogPayload: Swift.String
+  @objc deinit
+}
+public enum ElectricityCompany : Swift.Int, Swift.CaseIterable {
+  case Unknown, NorthCairo, SouthCairo, Canal, Alexandria, MiddleEgypt, UpperEgypt, Behira, NorthDelta, SouthDelta
+  public static func getById(id: Swift.Int!) -> SahlSDKLibIOS.ElectricityCompany
+  public init?(rawValue: Swift.Int)
+  public typealias AllCases = [SahlSDKLibIOS.ElectricityCompany]
+  public typealias RawValue = Swift.Int
+  public static var allCases: [SahlSDKLibIOS.ElectricityCompany] {
+    get
+  }
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+extension SahlSDKLibIOS.MeterManufacturer : Swift.Equatable {}
+extension SahlSDKLibIOS.MeterManufacturer : Swift.Hashable {}
+extension SahlSDKLibIOS.MeterManufacturer : Swift.RawRepresentable {}
+extension SahlSDKLibIOS.ErrorCategory : Swift.Equatable {}
+extension SahlSDKLibIOS.ErrorCategory : Swift.Hashable {}
+extension SahlSDKLibIOS.ErrorCategory : Swift.RawRepresentable {}
+extension SahlSDKLibIOS.ElectricityCompany : Swift.Equatable {}
+extension SahlSDKLibIOS.ElectricityCompany : Swift.Hashable {}
+extension SahlSDKLibIOS.ElectricityCompany : Swift.RawRepresentable {}
