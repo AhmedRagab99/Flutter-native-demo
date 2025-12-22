@@ -1,4 +1,6 @@
 // Example object to send/receive
+import 'dart:io';
+
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -6,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'dart:async';
 
 import 'package:flutter/services.dart';
+import 'package:flutter_module_test/handlers/SpeechRecognizerHelper.dart';
 // import 'package:vendor_bridge/vendor_bridge.dart';
 
 import './RechargeOptions.dart';
@@ -47,6 +50,7 @@ class _SearchScreenState extends State<SearchScreen>
   final TextEditingController _searchController = TextEditingController();
   late TabController _tabController;
   String _searchQuery = '';
+  File? _selectedImage;
 
   @override
   void initState() {
@@ -54,6 +58,8 @@ class _SearchScreenState extends State<SearchScreen>
     _tabController = TabController(length: 2, vsync: this);
     _searchController.addListener(() {
       setState(() {
+        SpeechRecognizerHelper.stop();
+
         _searchQuery = _searchController.text;
       });
     });
@@ -91,9 +97,60 @@ class _SearchScreenState extends State<SearchScreen>
       ),
       body: Column(
         children: [
-          buildSearchBar(
-            searchController: _searchController,
-            searchQuery: _searchQuery,
+          Column(
+            children: [
+              buildSearchBar(
+                searchController: _searchController,
+                searchQuery: _searchQuery,
+                context: context,
+                onImagePicked: (File image) {
+                  setState(() {
+                    _selectedImage = image;
+                  });
+                },
+              ),
+              if (_selectedImage != null)
+                Container(
+                  margin: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 8,
+                  ),
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(
+                    color: Colors.grey.shade100,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: Colors.grey.shade300),
+                  ),
+                  child: Row(
+                    children: [
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        child: Image.file(
+                          _selectedImage!,
+                          width: 60,
+                          height: 60,
+                          fit: BoxFit.cover,
+                        ),
+                      ),
+                      const SizedBox(width: 16),
+                      Expanded(
+                        child: Text(
+                          'Image selected from gallery',
+                          style: const TextStyle(fontSize: 16),
+                        ),
+                      ),
+                      IconButton(
+                        icon: const Icon(Icons.close, color: Colors.grey),
+                        onPressed: () {
+                          setState(() {
+                            _selectedImage = null;
+                          });
+                        },
+                      ),
+                    ],
+                  ),
+                ),
+            ],
           ),
           _buildTabBar(),
           Expanded(
